@@ -1,0 +1,48 @@
+print the system date and time
+Wed, Sep 10, 2025  5:39:54 PM
+print the uptime
+print the CPU load
+print the memory usage
+print the disk usage
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  238G   84G  155G  36% /
+print top 5 memory consuming processes
+check nginx status
+nginx is not working
+check ssh status
+ssh is not working
+========================
+ System Health Check - 2025-09-10 17:41:34
+========================
+
+ Date & Time:
+Wed, Sep 10, 2025  5:41:34 PM
+
+⏱ Uptime:
+up 21745 minutes
+
+ CPU Load:
+1.32, 1.32, 1.32
+
+ Memory Usage:
+Total: 8041 MB, Free: 940 MB, Used: 7101 MB
+
+ Disk Usage:
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  238G   84G  155G  36% /
+
+ Top 5 Memory-Consuming Processes:
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1814    1805    1805      30304  cons1     197609 17:41:36 /usr/bin/ps
+     1580       1    1580      25832  ?         197609   Sep  4 /usr/bin/mintty
+     1805    1707    1805      18660  cons1     197609 17:41:34 /usr/bin/bash
+     1815    1805    1805      17968  cons1     197609 17:41:36 /usr/bin/bash
+     1707       1    1707      17432  cons1     197609 17:39:08 /usr/bin/bash
+
+ Service Status:
+nginx: ❌ Not Running
+ssh: ❌ Not Running
+sshd: ❌ Not Running
+
+----------------------------------
+
